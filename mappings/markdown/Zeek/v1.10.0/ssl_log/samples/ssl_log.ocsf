@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "ssl",
+    "original_time": "2024-10-18T13:57:30.489454Z",
+    "logged_time": 1729259856459,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729259856459
+      }
+    ]
+  },
+  "category_uid": 4,
+  "class_uid": 4001,
+  "activity_id": 6,
+  "type_uid": 400106,
+  "severity_id": 1,
+  "time": 1729259850489,
+  "connection_info": {
+    "uid": "CgwD6k3ViUYQLs49A4",
+    "direction_id": 0,
+    "protocol_ver_id": 4
+  },
+  "src_endpoint": {
+    "ip": "10.1.0.104",
+    "port": 57335
+  },
+  "dst_endpoint": {
+    "ip": "172.241.1.68",
+    "port": 443
+  },
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "sensor"
+  },
+  "status_id": 2,
+  "status_detail": "certificate has expired",
+  "initiator_id": 1,
+  "tls": {
+    "version": "TLSv12",
+    "cipher": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+    "sni": "code.yengo.com",
+    "alert": 46,
+    "ja3_hash": {
+      "algorithm_id": 1,
+      "value": "f0bb8fb38d017e359d2692a270974136"
+    },
+    "ja3s_hash": {
+      "algorithm_id": 1,
+      "value": "00447ab319e9d94ba2b4c1248e155917"
+    },
+    "tls_extension_list": [
+      {
+        "type_id": 16,
+        "data": "h2"
+      }
+    ]
+  },
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "10.1.0.104"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "172.241.1.68"
+    }
+  ],
+  "unmapped": {
+    "cert_chain_fps": [
+      "b0517ac6a5e27ca615398ccdb75dc376a8d7df3059f73c3f1d6b3bf6739513ed",
+      "67add1166b020ae61b8f5fd96813c04c2aa589960796865572a3c7e737613dfd",
+      "6d99fb265eb1c5b3844765fcbc648f3cd8e1bffafdc4c2f99b9d47cf7ff1c24f"
+    ],
+    "client_cert_chain_fps": [
+      "b0517ac6a5e27ca615398ccdb75dc376a8d7df3059f73c3f1d6b3bf6739513ef",
+      "67add1166b020ae61b8f5fd96813c04c2aa589960796865572a3c7e737613dff"
+    ],
+    "curve": "x25519",
+    "issuer": "CN=R3,O=Let's Encrypt,C=US",
+    "resumed": false,
+    "sni_matches_cert": true,
+    "ssl_history": "CsxknL",
+    "subject": "CN=code.yengo.com"
+  }
+}
