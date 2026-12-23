@@ -83,6 +83,7 @@
     }
   ],
   "unmapped": {
+    "TC": false,
     "Z": 0,
     "icann_domain": "amazonaws.com",
     "icann_host_subdomain": "staging-validation-poc.s3",
