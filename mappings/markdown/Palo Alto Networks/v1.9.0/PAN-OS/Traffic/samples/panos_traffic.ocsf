@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "version": "1.9.0",
+    "profiles": [
+      "security_control"
+    ],
+    "product": {
+      "name": "PAN-OS",
+      "vendor_name": "Palo Alto Networks"
+    },
+    "log_name": "TRAFFIC",
+    "original_event_uid": "7342189541",
+    "original_time": "2026/12/23 09:05:12",
+    "logged_time": 1798034712345
+  },
+  "category_uid": 4,
+  "class_uid": 4001,
+  "activity_id": 2,
+  "type_uid": 400102,
+  "severity_id": 1,
+  "time": 1798034712000,
+  "timezone_offset": -300,
+  "action_id": 1,
+  "disposition_id": 1,
+  "is_alert": false,
+  "status_id": 1,
+  "app_name": "ssl",
+  "initiator_id": 1,
+  "firewall_rule": {
+    "name": "allow-web-outbound",
+    "uid": "3f2504e0-4f89-41d3-9a0c-0305e82c3301"
+  },
+  "status_detail": "tcp-fin",
+  "connection_info": {
+    "uid": "33760",
+    "direction_id": 0,
+    "protocol_name": "tcp",
+    "protocol_ver_id": 4,
+    "protocol_num": 6
+  },
+  "src_endpoint": {
+    "ip": "10.1.1.10",
+    "port": 51234,
+    "zone": "trust",
+    "interface_name": "ethernet1/2",
+    "owner": {
+      "name": "jdoe",
+      "domain": "example"
+    },
+    "proxy_endpoint": {
+      "ip": "198.51.100.7",
+      "port": 31544
+    }
+  },
+  "dst_endpoint": {
+    "ip": "203.0.113.50",
+    "port": 443,
+    "zone": "untrust",
+    "interface_name": "ethernet1/1",
+    "location": {
+      "country": "US"
+    }
+  },
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "fw-example-01",
+    "uid": "012345678901",
+    "type_id": 9
+  },
+  "traffic": {
+    "start_time": 1798034700000,
+    "end_time": 1798034712000,
+    "timespan": {
+      "duration": 12000,
+      "type_id": 1
+    },
+    "bytes_in": 4562,
+    "bytes_out": 1270,
+    "bytes": 5832,
+    "packets_in": 13,
+    "packets_out": 11,
+    "packets": 24
+  },
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "10.1.1.10"
+    },
+    {
+      "name": "src_endpoint.proxy_endpoint.ip",
+      "type_id": 2,
+      "value": "198.51.100.7"
+    },
+    {
+      "name": "src_endpoint.owner.name",
+      "type_id": 4,
+      "value": "jdoe"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "203.0.113.50"
+    }
+  ],
+  "unmapped": {
+    "action_source": "from-policy",
+    "actionflags": "0x0",
+    "category": "computer-and-internet-info",
+    "category_of_app": "networking",
+    "characteristic_of_app": [
+      "used-by-malware",
+      "able-to-transfer-files",
+      "has-known-vulnerability",
+      "tunnel-other-application",
+      "pervasive-use"
+    ],
+    "flags": "0x400000",
+    "is_saas_of_app": "0",
+    "logset": "default",
+    "offloaded": "0",
+    "risk_of_app": "4",
+    "sanctioned_state_of_app": "0",
+    "srcloc": "10.0.0.0-10.255.255.255",
+    "subcategory_of_app": "encrypted-tunnel",
+    "technology_of_app": "browser-based",
+    "tunneled_app": "untunneled",
+    "vsys": "vsys1"
+  }
+}
