@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "rdp",
+    "original_time": "2024-10-16T04:54:20.366021Z",
+    "logged_time": 1729054474526,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729054474526
+      }
+    ]
+  },
+  "category_uid": 4,
+  "class_uid": 4005,
+  "activity_id": 6,
+  "type_uid": 400506,
+  "severity_id": 1,
+  "time": 1729054460366,
+  "connection_info": {
+    "uid": "CIuEvA4WtEAVJsMMbj",
+    "direction_id": 0,
+    "protocol_name": "tcp",
+    "protocol_num": 6,
+    "protocol_ver_id": 4
+  },
+  "src_endpoint": {
+    "ip": "192.168.57.1",
+    "port": 50929
+  },
+  "dst_endpoint": {
+    "ip": "192.168.57.8",
+    "port": 3389
+  },
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "sensor"
+  },
+  "status_id": 1,
+  "status_detail": "encrypted",
+  "identifier_cookie": "Administrator",
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.57.1"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.57.8"
+    }
+  ],
+  "unmapped": {
+    "cert_count": 0,
+    "channels_joined": 3,
+    "inferences": [
+      "IPWA",
+      "SOC"
+    ],
+    "security_protocol": "HYBRID"
+  }
+}
+{
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "rdp",
+    "original_time": "2024-10-16T04:18:00.877142Z",
+    "logged_time": 1729052292066,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729052292066
+      }
+    ]
+  },
+  "category_uid": 4,
+  "class_uid": 4005,
+  "activity_id": 6,
+  "type_uid": 400506,
+  "severity_id": 1,
+  "time": 1729052280877,
+  "connection_info": {
+    "uid": "CTvJ8s31CqSnorBi99",
+    "direction_id": 0,
+    "protocol_name": "tcp",
+    "protocol_num": 6,
+    "protocol_ver_id": 4
+  },
+  "src_endpoint": {
+    "ip": "192.168.202.16",
+    "port": 52593,
+    "hostname": "bty",
+    "fingerprints": [
+      {
+        "algorithm_id": 1,
+        "value": "27956f914067e63f3dba1e7d563e0e86"
+      }
+    ]
+  },
+  "dst_endpoint": {
+    "ip": "192.168.2.100",
+    "port": 3389
+  },
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "sensor"
+  },
+  "status_id": 1,
+  "status_detail": "Success",
+  "protocol_ver": "RDP 5.1",
+  "identifier_cookie": "rooty",
+  "keyboard_info": {
+    "keyboard_layout": "English - United States"
+  },
+  "remote_display": {
+    "physical_width": 800,
+    "physical_height": 600,
+    "color_depth": 24
+  },
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.202.16"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.2.100"
+    },
+    {
+      "name": "src_endpoint.hostname",
+      "type_id": 1,
+      "value": "bty"
+    }
+  ],
+  "unmapped": {
+    "cert_count": 1,
+    "cert_permanent": true,
+    "cert_type": "RSA",
+    "channels_joined": 0,
+    "client_channels": [
+      "cliprdr"
+    ],
+    "client_dig_product_id": "3c571ed0-3415-474b-ae94-74e151b",
+    "encryption_level": "Client compatible",
+    "encryption_method": "128bit",
+    "inferences": [],
+    "rdfp_string": "4,8,00000003,00000009,00000000,cliprdr:0000a0c0",
+    "security_protocol": "RDP"
+  }
+}
