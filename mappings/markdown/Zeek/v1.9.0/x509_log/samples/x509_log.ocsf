@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "version": "1.9.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "x509",
+    "original_time": "2024-11-19T16:57:42.534728Z",
+    "logged_time": 1732035462534,
+    "loggers": [
+      {
+        "name": "sensor.aod-20241107.training.corelight.io",
+        "logged_time": 1732035462534
+      }
+    ]
+  },
+  "category_uid": 4,
+  "class_uid": 4001,
+  "activity_id": 99,
+  "type_uid": 400199,
+  "severity_id": 1,
+  "time": 1732035462534,
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "sensor.aod-20241107.training.corelight.io"
+  },
+  "activity_name": "Certificate details",
+  "src_endpoint": {
+    "ip": "192.168.100.10"
+  },
+  "dst_endpoint": {
+    "ip": "52.123.249.188"
+  },
+  "tls": {
+    "version": "Unknown",
+    "certificate": {
+      "version": "3",
+      "serial_number": "0C34C0B2A945152AF38D0281A8A02B41",
+      "subject": "CN=ecs.office.com,O=Microsoft Corporation,L=Redmond,ST=Washington,C=US",
+      "issuer": "CN=DigiCert Cloud Services CA-1,O=DigiCert Inc,C=US",
+      "created_time": 1719446400000,
+      "expiration_time": 1750982399000,
+      "fingerprints": [
+        {
+          "algorithm_id": 3,
+          "value": "73556d5e0b4f40194c79d8f803708069c0f3653f306315c314919e9e4fe34d18"
+        }
+      ],
+      "sans": [
+        {
+          "name": "ecs.office.com",
+          "type": "DNS"
+        }
+      ]
+    }
+  },
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.100.10"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "52.123.249.188"
+    }
+  ],
+  "unmapped": {
+    "certificate.key_alg": "rsaEncryption",
+    "certificate.sig_alg": "sha256WithRSAEncryption",
+    "certificate.key_type": "rsa",
+    "certificate.key_length": 2048,
+    "certificate.exponent": "65537",
+    "basic_constraints.ca": false,
+    "host_cert": true,
+    "client_cert": false
+  }
+}
