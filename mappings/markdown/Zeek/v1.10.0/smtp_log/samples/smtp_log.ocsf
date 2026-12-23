@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "smtp",
+    "original_time": "2024-10-16T01:45:13.466361Z",
+    "logged_time": 1729043121725,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729043121725
+      }
+    ],
+    "correlation_uid": "CeeTpA1FJhH0qqvUsb"
+  },
+  "category_uid": 4,
+  "class_uid": 4009,
+  "activity_id": 1,
+  "type_uid": 400901,
+  "severity_id": 1,
+  "time": 1729043113466,
+  "src_endpoint": {
+    "ip": "10.4.20.103",
+    "port": 49817
+  },
+  "dst_endpoint": {
+    "ip": "202.124.241.204",
+    "port": 25
+  },
+  "direction_id": 0,
+  "protocol_name": "SMTP",
+  "command": "localhost",
+  "from": "richq@resultslifecoaching.com.au",
+  "to": [
+    "estimating@beenleighinterior.com.au"
+  ],
+  "email": {
+    "from_mailbox": "info <richq@resultslifecoaching.com.au>",
+    "to_mailboxes": [
+      "Warren Lutze <estimating@beenleighinterior.com.au>"
+    ],
+    "from": "richq@resultslifecoaching.com.au",
+    "to": [
+      "estimating@beenleighinterior.com.au"
+    ],
+    "subject": "RE: Lot 49 Green Road Estate, Regents Park",
+    "message_uid": "<0d64537c-c0aa-4573-b69a-aee01a03efc4@local>",
+    "urls": [
+      {
+        "url_string": "http://www.beenleighinterior.com.au/"
+      },
+      {
+        "url_string": "https://gnxpublishers.ca/wp-content/uploads/2020/04/vary/28506345.zip"
+      },
+      {
+        "url_string": "http://www.dinkumdunnies.com.au"
+      },
+      {
+        "url_string": "http://cimfl.com/wp-content/vary/100516985.zip"
+      },
+      {
+        "url_string": "http://ns-hd.co.jp/wp-content/uploads/2020/04/vary/63223.zip"
+      },
+      {
+        "url_string": "http://schemas.microsoft.com/office/2004/12/omml"
+      },
+      {
+        "url_string": "http://www.w3.org/TR/REC-html40"
+      }
+    ]
+  },
+  "status_detail": "250 OK id=1jQdTE-00052K-Gx",
+  "status_code": "250",
+  "status_id": 1,
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "10.4.20.103"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "202.124.241.204"
+    },
+    {
+      "name": "email.from",
+      "type_id": 5,
+      "value": "richq@resultslifecoaching.com.au"
+    }
+  ],
+  "unmapped": {
+    "date": "Mon, 20 Apr 2020 23:53:46 +0300",
+    "domains": [
+      "cimfl.com",
+      "www.w3.org",
+      "www.dinkumdunnies.com.au",
+      "gnxpublishers.ca",
+      "www.beenleighinterior.com.au",
+      "ns-hd.co.jp",
+      "schemas.microsoft.com"
+    ],
+    "fuids": [
+      "FiXeGk2NgUY1a8pbGd",
+      "FGK0ZMKFkbaCdD1Y6"
+    ],
+    "is_webmail": false,
+    "tls": false,
+    "trans_depth": 3
+  }
+}
+{
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "smtp",
+    "original_time": "2024-10-16T04:54:29.341674Z",
+    "logged_time": 1729054469553,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729054469553
+      }
+    ],
+    "correlation_uid": "CLBehalPxWB23iVu"
+  },
+  "category_uid": 4,
+  "class_uid": 4009,
+  "activity_id": 1,
+  "type_uid": 400901,
+  "severity_id": 1,
+  "time": 1729054469341,
+  "src_endpoint": {
+    "ip": "192.168.0.12",
+    "port": 1713
+  },
+  "dst_endpoint": {
+    "ip": "192.168.0.13",
+    "port": 25
+  },
+  "direction_id": 0,
+  "protocol_name": "SMTP",
+  "command": "napier",
+  "from": "martin.tor@4salet.com",
+  "to": [
+    "bert.manly@five8nine.com"
+  ],
+  "email": {
+    "from_mailbox": "\"Fred Smith\" <martin.tor@4salet.com>",
+    "to_mailboxes": [
+      "<bert.manly@five8nine.com>"
+    ],
+    "from": "martin.tor@4salet.com",
+    "to": [
+      "bert.manly@five8nine.com"
+    ],
+    "subject": "T2theS4gSSB0aGluayBpdCBpcyBhbGwgc2V0dXAgZm9yIHlvdS4gSnVzdCBjb25uZWN0IHRvIHRoZSBsaW5rLCBhbmQgaXQgc2hvdWxkIGJlIGZpbmUu",
+    "message_uid": "<327D7B5223214259B3756468AFF23AAE@napier>"
+  },
+  "status_detail": "250 2.6.0  <327D7B5223214259B3756468AFF23AAE@napier> Queued mail for delivery",
+  "status_code": "250",
+  "status_id": 1,
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.0.12"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.0.13"
+    },
+    {
+      "name": "email.from",
+      "type_id": 5,
+      "value": "martin.tor@4salet.com"
+    }
+  ],
+  "unmapped": {
+    "date": "Mon, 11 Mar 2013 22:10:34 -0000",
+    "fuids": [
+      "FqsWrT3HKOPfML4gQh"
+    ],
+    "is_webmail": false,
+    "tls": false,
+    "trans_depth": 1,
+    "user_agent": "Microsoft Outlook Express 6.00.3790.3959"
+  }
+}
