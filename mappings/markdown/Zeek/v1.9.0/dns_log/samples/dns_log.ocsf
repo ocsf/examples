@@ -1,0 +1,96 @@
+{
+  "metadata": {
+    "version": "1.9.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "dns",
+    "original_time": "2024-10-18T14:30:29.145864Z",
+    "logged_time": 1729261829149,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729261829149
+      }
+    ]
+  },
+  "category_uid": 4,
+  "class_uid": 4003,
+  "activity_id": 6,
+  "type_uid": 400306,
+  "severity_id": 1,
+  "time": 1729261829145,
+  "connection_info": {
+    "uid": "CSTYRyVNejbcG9lQf",
+    "direction_id": 0,
+    "protocol_name": "udp",
+    "protocol_num": 17,
+    "protocol_ver_id": 4
+  },
+  "src_endpoint": {
+    "ip": "172.27.0.137",
+    "port": 34526
+  },
+  "dst_endpoint": {
+    "ip": "172.27.0.2",
+    "port": 53
+  },
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "sensor"
+  },
+  "status_id": 1,
+  "query_time": 1729261829145,
+  "response_time": 1729261829149,
+  "transaction_id": 60300,
+  "flag_ids": [
+    3,
+    4
+  ],
+  "query": {
+    "hostname": "staging-validation-poc.s3.amazonaws.com",
+    "type": "AAAA",
+    "class": "IN"
+  },
+  "rcode_id": 0,
+  "rcode": "NoError",
+  "answers": [
+    {
+      "rdata": "s3-1-w.amazonaws.com",
+      "ttl": 300
+    },
+    {
+      "rdata": "s3-w.us-east-1.amazonaws.com",
+      "ttl": 140
+    }
+  ],
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "172.27.0.137"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "172.27.0.2"
+    },
+    {
+      "name": "query.hostname",
+      "type_id": 1,
+      "value": "staging-validation-poc.s3.amazonaws.com"
+    }
+  ],
+  "unmapped": {
+    "TC": false,
+    "Z": 0,
+    "icann_domain": "amazonaws.com",
+    "icann_host_subdomain": "staging-validation-poc.s3",
+    "icann_tld": "com",
+    "is_trusted_domain": false,
+    "qclass": 1,
+    "qtype": 28,
+    "rejected": false
+  }
+}
