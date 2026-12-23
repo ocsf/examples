@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "version": "1.9.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "log_name": "ssh",
+    "original_time": "2024-10-16T04:54:04.474340Z",
+    "logged_time": 1729054444950,
+    "loggers": [
+      {
+        "name": "sensor",
+        "logged_time": 1729054444950
+      }
+    ]
+  },
+  "category_uid": 4,
+  "class_uid": 4007,
+  "activity_id": 6,
+  "type_uid": 400706,
+  "severity_id": 1,
+  "time": 1729054444474,
+  "connection_info": {
+    "uid": "CwjjT11TKp4IDDkiol",
+    "direction_id": 1,
+    "protocol_name": "tcp",
+    "protocol_num": 6,
+    "protocol_ver_id": 4
+  },
+  "src_endpoint": {
+    "ip": "3.18.161.242",
+    "port": 52100,
+    "agent_list": [
+      {
+        "name": "SSH-2.0-OpenSSH_8.1p1 Debian-1",
+        "type_id": 9
+      }
+    ],
+    "location": {
+      "city": "Columbus",
+      "country": "US",
+      "region": "US-OH",
+      "lat": 39.9625,
+      "long": -83.0061
+    }
+  },
+  "dst_endpoint": {
+    "ip": "192.168.10.152",
+    "port": 22,
+    "agent_list": [
+      {
+        "name": "SSH-2.0-OpenSSH_7.6p1 Ubuntu-4ubuntu0.3",
+        "type_id": 9
+      }
+    ]
+  },
+  "observation_point_id": 3,
+  "network_observation_point": {
+    "name": "sensor"
+  },
+  "status_id": 1,
+  "protocol_ver": "2",
+  "client_hassh": {
+    "fingerprint": {
+      "algorithm_id": 20,
+      "value": "ec7378c1a92f5a8dde7e8b7a1ddf33d1"
+    },
+    "algorithm": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1,ext-info-c;chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com;umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1;none,zlib@openssh.com,zlib"
+  },
+  "server_hassh": {
+    "fingerprint": {
+      "algorithm_id": 20,
+      "value": "b12d2871a1189eff20364cf5333619ee"
+    },
+    "algorithm": "curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,diffie-hellman-group14-sha1;chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com;umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1;none,zlib@openssh.com"
+  },
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "3.18.161.242"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "192.168.10.152"
+    }
+  ],
+  "unmapped": {
+    "auth_attempts": 2,
+    "cipher_alg": "chacha20-poly1305@openssh.com",
+    "compression_alg": "none",
+    "cshka": "ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,ssh-ed25519-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-rsa-cert-v01@openssh.com,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,ssh-ed25519,rsa-sha2-512,rsa-sha2-256,ssh-rsa",
+    "hasshVersion": "1.1",
+    "host_key": "eb:ce:a8:7f:51:fe:32:ac:16:a0:f0:1d:9c:d8:db:54",
+    "host_key_alg": "ecdsa-sha2-nistp256",
+    "inferences": [
+      "CTS",
+      "PKA",
+      "AUTO",
+      "LFD"
+    ],
+    "kex_alg": "curve25519-sha256",
+    "mac_alg": "umac-64-etm@openssh.com",
+    "sshka": "ssh-rsa,rsa-sha2-512,rsa-sha2-256,ecdsa-sha2-nistp256,ssh-ed25519"
+  }
+}
