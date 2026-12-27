@@ -1,0 +1,148 @@
+{
+  "activity_id": 1,
+  "activity_name": "Create",
+  "category_uid": 2,
+  "category_name": "Findings",
+  "class_uid": 2004,
+  "class_name": "Detection Finding",
+  "type_uid": 200401,
+  "type_name": "Detection Finding: Create",
+  "time": 1797736455926,
+  "timezone_offset": 660,
+  "severity_id": 3,
+  "severity": "Medium",
+  "status_id": 1,
+  "status": "New",
+  "is_alert": true,
+  "message": "sshd: brute force trying to get access to the system. Authentication failed.",
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Wazuh",
+      "vendor_name": "Wazuh"
+    },
+    "original_event_uid": "1797736455.482913",
+    "original_time": "2026-12-20T14:14:15.926+1100",
+    "reporter": {
+      "hostname": "wazuh-manager"
+    }
+  },
+  "finding_info": {
+    "uid": "1797736455.482913",
+    "title": "sshd: brute force trying to get access to the system. Authentication failed.",
+    "created_time": 1797736455926,
+    "types": [
+      "syslog",
+      "sshd",
+      "authentication_failures"
+    ],
+    "data_sources": [
+      "/var/log/auth.log"
+    ],
+    "analytic": {
+      "type_id": 1,
+      "type": "Rule",
+      "uid": "5763",
+      "name": "sshd: brute force trying to get access to the system. Authentication failed."
+    },
+    "attacks": [
+      {
+        "tactic": {
+          "name": "Credential Access"
+        },
+        "technique": {
+          "uid": "T1110",
+          "name": "Brute Force"
+        }
+      }
+    ]
+  },
+  "device": {
+    "type_id": 0,
+    "type": "Unknown",
+    "hostname": "web01",
+    "name": "web01",
+    "ip": "192.0.2.10",
+    "agent_list": [
+      {
+        "uid": "001",
+        "name": "web01",
+        "vendor_name": "Wazuh"
+      }
+    ]
+  },
+  "evidences": [
+    {
+      "src_endpoint": {
+        "ip": "203.0.113.45",
+        "port": 51540
+      },
+      "user": {
+        "name": "deploy"
+      },
+      "data": {
+        "full_log": "Dec 20 14:14:14 web01 sshd[4133]: Failed password for deploy from 203.0.113.45 port 51540 ssh2",
+        "previous_output": "Dec 20 14:14:12 web01 sshd[4133]: Failed password for deploy from 203.0.113.45 port 51540 ssh2\nDec 20 14:14:10 web01 sshd[4127]: Failed password for deploy from 203.0.113.45 port 51528 ssh2\nDec 20 14:14:07 web01 sshd[4127]: Failed password for deploy from 203.0.113.45 port 51528 ssh2\nDec 20 14:14:05 web01 sshd[4127]: Failed password for deploy from 203.0.113.45 port 51528 ssh2\nDec 20 14:14:03 web01 sshd[4121]: Failed password for deploy from 203.0.113.45 port 51514 ssh2\nDec 20 14:14:00 web01 sshd[4121]: Failed password for deploy from 203.0.113.45 port 51514 ssh2\nDec 20 14:13:58 web01 sshd[4121]: Failed password for deploy from 203.0.113.45 port 51514 ssh2"
+      }
+    }
+  ],
+  "observables": [
+    {
+      "name": "evidences[0].src_endpoint.ip",
+      "type_id": 2,
+      "type": "IP Address",
+      "value": "203.0.113.45"
+    },
+    {
+      "name": "evidences[0].user.name",
+      "type_id": 4,
+      "type": "User Name",
+      "value": "deploy"
+    },
+    {
+      "name": "device.hostname",
+      "type_id": 1,
+      "type": "Hostname",
+      "value": "web01"
+    }
+  ],
+  "unmapped": {
+    "rule": {
+      "level": 10,
+      "frequency": 8,
+      "firedtimes": 1,
+      "mail": false,
+      "gdpr": [
+        "IV_35.7.d",
+        "IV_32.2"
+      ],
+      "hipaa": [
+        "164.312.b"
+      ],
+      "nist_800_53": [
+        "SI.4",
+        "AU.14",
+        "AC.7"
+      ],
+      "pci_dss": [
+        "11.4",
+        "10.2.4",
+        "10.2.5"
+      ],
+      "tsc": [
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "predecoder": {
+      "program_name": "sshd",
+      "timestamp": "Dec 20 14:14:14"
+    },
+    "decoder": {
+      "parent": "sshd",
+      "name": "sshd"
+    }
+  }
+}
