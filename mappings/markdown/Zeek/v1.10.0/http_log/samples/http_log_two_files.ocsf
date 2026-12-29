@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "version": "1.10.0",
+    "product": {
+      "name": "Zeek",
+      "vendor_name": "Zeek"
+    },
+    "original_time": "1234567890.124964"
+  },
+  "category_uid": 4,
+  "class_uid": 4002,
+  "activity_id": 6,
+  "type_uid": 400206,
+  "severity_id": 1,
+  "time": 1234567890124,
+  "connection_info": {
+    "uid": "CmqKwJ3ndTEA8kCFfd",
+    "direction_id": 0,
+    "protocol_name": "tcp",
+    "protocol_num": 6,
+    "protocol_ver_id": 4
+  },
+  "src_endpoint": {
+    "ip": "192.0.2.42",
+    "port": 33211
+  },
+  "dst_endpoint": {
+    "ip": "192.88.99.42",
+    "port": 80
+  },
+  "observation_point_id": 3,
+  "http_request": {
+    "http_method": "POST",
+    "version": "1.1",
+    "user_agent": "Crafted/1.0 (HTTP)",
+    "body_length": 144,
+    "url": {
+      "scheme": "http",
+      "hostname": "192.88.99.42",
+      "path": "/abcd"
+    }
+  },
+  "http_response": {
+    "code": 200,
+    "status": "OK",
+    "body_length": 4
+  },
+  "status_code": "200",
+  "status_id": 1,
+  "observables": [
+    {
+      "name": "src_endpoint.ip",
+      "type_id": 2,
+      "value": "192.0.2.42"
+    },
+    {
+      "name": "dst_endpoint.ip",
+      "type_id": 2,
+      "value": "192.88.99.42"
+    },
+    {
+      "name": "http_request.url.hostname",
+      "type_id": 1,
+      "value": "192.88.99.42"
+    }
+  ],
+  "unmapped": {
+    "orig_filenames": [
+      "report.txt"
+    ],
+    "orig_fuids": [
+      "Fu9Yee34krxbWTrOhf",
+      "Fk9WvV5rFyIJpitsd"
+    ],
+    "orig_mime_types": [
+      "text/plain"
+    ],
+    "resp_fuids": [
+      "FZewBO1CBhaIt3jyeh"
+    ],
+    "trans_depth": 1
+  }
+}

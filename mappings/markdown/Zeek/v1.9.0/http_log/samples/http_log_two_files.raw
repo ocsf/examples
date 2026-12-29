@@ -1,0 +1,32 @@
+{
+    "ts": 1234567890.124964,
+    "uid": "CmqKwJ3ndTEA8kCFfd",
+    "id.orig_h": "192.0.2.42",
+    "id.orig_p": 33211,
+    "id.resp_h": "192.88.99.42",
+    "id.resp_p": 80,
+    "trans_depth": 1,
+    "method": "POST",
+    "host": "192.88.99.42",
+    "uri": "/abcd",
+    "version": "1.1",
+    "user_agent": "Crafted/1.0 (HTTP)",
+    "request_body_len": 144,
+    "response_body_len": 4,
+    "status_code": 200,
+    "status_msg": "OK",
+    "tags": [],
+    "orig_fuids": [
+        "Fu9Yee34krxbWTrOhf",
+        "Fk9WvV5rFyIJpitsd"
+    ],
+    "orig_filenames": [
+        "report.txt"
+    ],
+    "orig_mime_types": [
+        "text/plain"
+    ],
+    "resp_fuids": [
+        "FZewBO1CBhaIt3jyeh"
+    ]
+}

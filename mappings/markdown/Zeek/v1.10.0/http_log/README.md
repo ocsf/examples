@@ -91,6 +91,6 @@ Fields described here are subject to dynamic mappings contingent on a conditiona
 | `unmapped` | `resp_filenames`  | An ordered vector of filenames from the server.                                                                                      |
 | `unmapped` | `resp_mime_types` | An ordered vector of mime types from the server.                                                                                     |
 
-The file lists stay in `unmapped` because `http_activity` has room for one `file`, and Zeek's lists can differ in length, so a name can't be matched to an ID.
+The file lists stay in `unmapped` because `http_activity` has room for one `file`, and a name or MIME type can't be matched to an ID by position. Zeek adds a filename only when the request or response gives one, and a MIME type only when it detects one, so the lists can differ in length. In the `http_log_two_files` sample, two IDs share one filename and one MIME type, and all four ways of pairing them give the same lists. That sample is row 19 of `raw_sample_log_dataset/Zeek/http.log`, with one filename and one MIME type added. To link a file's name and type to its ID, match on `fuid` in files.log.
 
 Do not map `password`. Zeek sets it when it captures basic authentication passwords. The Corelight version of this log calls `host` `dest_host`.
